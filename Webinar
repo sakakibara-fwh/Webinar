@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ウェビナー登録</title>
+<style>
+body, html {
+margin: 0;
+padding: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background-color: #ffffff;
+}
+.iframe-container {
+width: 1280px; //ここを希望の幅で固定
+height: 100vh;
+}
+iframe {
+width: 100%;
+height: 1000px;
+border: none;
+}
+</style>
+</head>
+<body>
+<div class="iframe-container">
+<iframe src="https://sharev3.click.dev/ee42fead-fdee-477a-bfb3-6df5bdbeb71d" allowfullscreen="" allowpaymentrequest="true"></iframe>
+</div>
+</body>
+</html>
